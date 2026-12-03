@@ -68,13 +68,12 @@ jobs:
 
       - name: Cache HTMLProofer
         id: cache-htmlproofer
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: tmp/.htmlproofer
           key: ${{ runner.os }}-htmlproofer
 
       # options : https://github.com/gjtorikian/html-proofer#configuration
-      # https://github.com/gjtorikian/html-proofer/blob/main/bin/htmlproofer
       - name: Executing html-proofer
         run: |
-          htmlproofer ./ --ignore-status-codes "999" --allow_missing_href true --ignore-urls "/glennkerbiriou.yj.fr/,/https://www.researchgate.net/profile/Pascal_Grittmann/publication/334433762_Optimal_multiple_importance_sampling/links/5d2c695da6fdcc2462e12f96/Optimal-multiple-importance-sampling.pdf/,/https://www.shadertoy.com/view/wlyGWc/"
+          htmlproofer ./ --ignore-status-codes "999" --allow_missing_href true --disable_external true

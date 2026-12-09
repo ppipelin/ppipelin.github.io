@@ -22,15 +22,22 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,550;1,400;1,550&family=Quicksand:wght@400;550&display=swap" rel="stylesheet">
 
-	<!-- Core CSS file -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css">
-	<!-- Skin CSS file (styling of UI - buttons, caption, etc.) In the folder of skin CSS file there are also: - .png and .svg icons sprite, - preloader.gif (for browsers that do not support CSS animations) -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css">
-	<!-- Core JS file -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.js"></script>
-	<!-- UI JS file -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
-	<script async src="gallery/photos/script.js"></script>
+	<link rel="stylesheet" href="https://unpkg.com/photoswipe@5.4.4/dist/photoswipe.css">
+	<script type="module">
+		import PhotoSwipeLightbox from 'https://unpkg.com/photoswipe@5.4.4/dist/photoswipe-lightbox.esm.js';
+		import PhotoSwipe from 'https://unpkg.com/photoswipe@5.4.4/dist/photoswipe.esm.js';
+
+		const options = {
+			gallery: '#my-gallery',
+			children: 'a',
+			pswpModule: PhotoSwipe,
+			wheelToZoom: true,
+		};
+
+		const lightbox = new PhotoSwipeLightbox(options);
+
+		lightbox.init();
+	</script>
 	<link rel="stylesheet" href="styles.css">
 	<link rel="stylesheet" href="gallery/styles.css">
 	<link rel="stylesheet" href="gallery/photos/styles.css">
@@ -102,113 +109,54 @@
 				là
 			</a>
 		</div>
-		<div class="my-gallery col-md" itemscope itemtype="http://schema.org/ImageGallery">
+		<div class="pswp-gallery col-md" id="my-gallery" itemscope itemtype="http://schema.org/ImageGallery">
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7334.jpg" class="img" itemprop="contentUrl" data-size="5746x3831">
+				<a href="assets/photosHD/IMG_7334.jpg" data-pswp-width="5746" data-pswp-height="3831" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7334.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7328.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7328.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7328.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7387-Modifier.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7387-Modifier.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7387-Modifier.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7410.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7410.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7410.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8566.jpg" class="img" itemprop="contentUrl" data-size="5653x3769">
+				<a href="assets/photosHD/IMG_8566.jpg" data-pswp-width="5653" data-pswp-height="3769" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8566.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8561.jpg" class="img" itemprop="contentUrl" data-size="5954x3969">
+				<a href="assets/photosHD/IMG_8561.jpg" data-pswp-width="5954" data-pswp-height="3969" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8561.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8027.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_8027.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8027.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_9004.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_9004.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_9004.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_9037.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_9037.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_9037.jpg" itemprop="thumbnail" title="Photo of" alt="Photo Keywords">
 				</a>
 			</figure>
 		</div>
 	</div>
-	<!-- Root element of PhotoSwipe. Must have class pswp. -->
-	<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-
-		<!-- Background of PhotoSwipe. It's a separate element as animating opacity is faster than rgba(). -->
-		<div class="pswp__bg"></div>
-
-		<!-- Slides wrapper with overflow:hidden. -->
-		<div class="pswp__scroll-wrap">
-
-			<!-- Container that holds slides. PhotoSwipe keeps only 3 of them in the DOM to save memory. Don't modify these 3 pswp__item elements, data is added later on. -->
-			<div class="pswp__container">
-				<div class="pswp__item"></div>
-				<div class="pswp__item"></div>
-				<div class="pswp__item"></div>
-			</div>
-
-			<!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
-			<div class="pswp__ui pswp__ui--hidden">
-
-				<div class="pswp__top-bar">
-
-					<!--  Controls are self-explanatory. Order can be changed. -->
-
-					<div class="pswp__counter"></div>
-
-					<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-					<!-- <button class="pswp__button pswp__button--share" title="Share"></button> -->
-
-					<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-					<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-					<!-- Preloader demo https://codepen.io/dimsemenov/pen/yyBWoR -->
-					<!-- element will get class pswp__preloader--active when preloader is running -->
-					<div class="pswp__preloader">
-						<div class="pswp__preloader__icn">
-							<div class="pswp__preloader__cut">
-								<div class="pswp__preloader__donut"></div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-				</button>
-
-				<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-				</button>
-
-				<div class="pswp__caption">
-					<div class="pswp__caption__center"></div>
-				</div>
-
-			</div>
-
-		</div>
-	</div>
-
 	<br>
 
 	<footer class="undertow forehead +++">

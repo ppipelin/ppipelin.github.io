@@ -8,19 +8,26 @@
 	float: left;
 }
 
-.my-gallery img {
+.pswp-gallery {
+	float: left;
+}
+
+.my-gallery img,
+.pswp-gallery img {
 	width: 100%;
 	height: auto;
 }
 
-.my-gallery figure {
+.my-gallery figure,
+.pswp-gallery figure {
 	display: block;
 	float: left;
 	margin: 0 5px 5px 0;
 	width: 30%;
 }
 
-.my-gallery figcaption {
+.my-gallery figcaption,
+.pswp-gallery figcaption {
 	display: none;
 }
 
@@ -30,7 +37,8 @@
 
 /* Responsive */
 @media (max-width: 575px) {
-	.my-gallery figure {
+	.my-gallery figure,
+	.pswp-gallery figure {
 		width: 95%;
 	}
 }

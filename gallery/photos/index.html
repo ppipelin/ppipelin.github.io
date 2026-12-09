@@ -22,15 +22,22 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,550;1,400;1,550&family=Quicksand:wght@400;550&display=swap" rel="stylesheet">
 
-	<!-- Core CSS file -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css">
-	<!-- Skin CSS file (styling of UI - buttons, caption, etc.) In the folder of skin CSS file there are also: - .png and .svg icons sprite, - preloader.gif (for browsers that do not support CSS animations) -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css">
-	<!-- Core JS file -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.js"></script>
-	<!-- UI JS file -->
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
-	<script async src="gallery/photos/script.js"></script>
+	<link rel="stylesheet" href="https://unpkg.com/photoswipe@5.4.4/dist/photoswipe.css">
+	<script type="module">
+		import PhotoSwipeLightbox from 'https://unpkg.com/photoswipe@5.4.4/dist/photoswipe-lightbox.esm.js';
+		import PhotoSwipe from 'https://unpkg.com/photoswipe@5.4.4/dist/photoswipe.esm.js';
+
+		const options = {
+			gallery: '#my-gallery',
+			children: 'a',
+			pswpModule: PhotoSwipe,
+			wheelToZoom: true,
+		};
+
+		const lightbox = new PhotoSwipeLightbox(options);
+
+		lightbox.init();
+	</script>
 	<link rel="stylesheet" href="styles.css">
 	<link rel="stylesheet" href="gallery/styles.css">
 	<link rel="stylesheet" href="gallery/photos/styles.css">
@@ -101,216 +108,157 @@
 				là
 			</a>
 		</div>
-		<div class="my-gallery col-md" itemscope itemtype="http://schema.org/ImageGallery">
+		<div class="pswp-gallery col-md" id="my-gallery" itemscope itemtype="http://schema.org/ImageGallery">
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8701-Edit.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_8701-Edit.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8701-Edit.jpg" itemprop="thumbnail" title="Photo of a building in Montreal" alt="Photo Building Montreal Canada">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6064.jpg" class="img" itemprop="contentUrl" data-size="5900x3933">
+				<a href="assets/photosHD/IMG_6064.jpg" data-pswp-width="5900" data-pswp-height="3933" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_6064.jpg" title="Photo of a a Fukuoka Building" alt="Photo Building Fukuoka Japan Shadow">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8664-Edit.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_8664-Edit.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8664-Edit.jpg" itemprop="thumbnail" title="Photo of a cliff in Luberon" alt="Photo Cliff Luberon France">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8839.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_8839.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8839.jpg" itemprop="thumbnail" title="Photo of a rock in Canada" alt="Photo Rock Canada">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8115.jpg" class="img" itemprop="contentUrl" data-size="5979x3986">
+				<a href="assets/photosHD/IMG_8115.jpg" data-pswp-width="5979" data-pswp-height="3986" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8115.jpg" itemprop="thumbnail" title="Photo of Stanley Park in Vancouver" alt="Photo Vancouver Stanley Park Canada">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7735.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7735.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7735.jpg" itemprop="thumbnail" title="Photo of Stanley Park in Vancouver" alt="Photo Vancouver Stanley Park Canada">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_9039.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_9039.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_9039.jpg" itemprop="thumbnail" title="Photo of a building in Monastir" alt="Photo Building Monastir Tunisia">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_9061.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_9061.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_9061.jpg" itemprop="thumbnail" title="Photo of a building in London" alt="Photo Building London England">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_8590.jpg" class="img" itemprop="contentUrl" data-size="5904x3936">
+				<a href="assets/photosHD/IMG_8590.jpg" data-pswp-width="5904" data-pswp-height="3936" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_8590.jpg" itemprop="thumbnail" title="Photo of hanging clothes" alt="Photo Venise Murano Italy">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_0897.jpg" class="img" itemprop="contentUrl" data-size="3972x2234">
+				<a href="assets/photosHD/IMG_0897.jpg" data-pswp-width="3972" data-pswp-height="2234" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_0897.jpg" itemprop="thumbnail" title="Photo of a beach in Quiberon by night" alt="Photo Quiberon Night">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_1141.jpg" class="img" itemprop="contentUrl" data-size="6000x3375">
+				<a href="assets/photosHD/IMG_1141.jpg" data-pswp-width="6000" data-pswp-height="3375" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_1141.jpg" itemprop="thumbnail" title="Photo of a beach in Quiberon" alt="Photo Quiberon Beach Sand Sun">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7324.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7324.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7324.jpg" itemprop="thumbnail" title="Sunny Street photo in Avignon" alt="Photo Sunny Street Avignon">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7774.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7774.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7774.jpg" itemprop="thumbnail" title="Sunny Building in Roma" alt="Photo Sunny Building Roma">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7775.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7775.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7775.jpg" itemprop="thumbnail" title="Sunny Building in Roma" alt="Photo Sunny Building Roma">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_2125.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_2125.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_2125.jpg" itemprop="thumbnail" title="Photo of a laundry in Rennes" alt="Photo Rennes Laundry Blue Green Old">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_1990.jpg" class="img" itemprop="contentUrl" data-size="4778x3189">
+				<a href="assets/photosHD/IMG_1990.jpg" data-pswp-width="4778" data-pswp-height="3189" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_1990.jpg" itemprop="thumbnail" title="Photo of a washing machine in a laundry in Rennes" alt="Photo Rennes Laundry Washing Machine Blue Green Old">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_4614.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_4614.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_4614.jpg" itemprop="thumbnail" title="Black and white photo of a rapper, Lord Esperanza" alt="Photo Singer Rapper Lord Esperanza Smoke Black White">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6908.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
-					<img src="assets/photosSD/IMG_6908.jpg" itemprop="thumbnail" title="Black and white photo of a beach in Buguélès" alt="Photo Beach Buguélès Sand Black White">
+				<a href="assets/photosHD/IMG_6908.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
+					<img src="assets/photosSD/IMG_6908.jpg" itemprop="thumbnail" title="Black and white photo of a beach in Buguélès" alt="Photo Beach Buguélès	 Sand Black White">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6919.jpg" class="img" itemprop="contentUrl" data-size="6000x3375">
+				<a href="assets/photosHD/IMG_6919.jpg" data-pswp-width="6000" data-pswp-height="3375" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_6919.jpg" itemprop="thumbnail" title="Black and white photo of a beach in Buguélès" alt="Photo Beach Buguélès Sand Black White">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_0901.jpg" class="img" itemprop="contentUrl" data-size="2446x1376">
+				<a href="assets/photosHD/IMG_0901.jpg" data-pswp-width="2446" data-pswp-height="1376" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_0901.jpg" title="Photo of a boat moving on the sea near a lighthouse in Quiberon" alt="Photo Sea Boat Lighthouse Quiberon">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7882.jpg" class="img" itemprop="contentUrl" data-size="5963x3975">
+				<a href="assets/photosHD/IMG_7882.jpg" data-pswp-width="5963" data-pswp-height="3975" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7882.jpg" title="Photo of the mist over the sea in Vancouver" alt="Photo Sea Mist Vancouver Canada">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6734.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_6734.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_6734.jpg" itemprop="thumbnail" title="Photo at a funfair in Rennes with bokeh" alt="Photo Rennes Funfair Bokeh">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6738.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_6738.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_6738.jpg" itemprop="thumbnail" title="Photo at a funfair in Rennes with bokeh" alt="Photo Rennes Funfair Bokeh">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7479.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7479.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7479.jpg" itemprop="thumbnail" title="Photo of dark room" alt="Photo Dark Room">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_6816.jpg" class="img" itemprop="contentUrl" data-size="3252x2168">
+				<a href="assets/photosHD/IMG_6816.jpg" data-pswp-width="3252" data-pswp-height="2168" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_6816.jpg" itemprop="thumbnail" title="Photo of a skater in Rennes" alt="Photo Rennes Skater Vintage">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_5151.jpg" class="img" itemprop="contentUrl" data-size="4000x6000">
+				<a href="assets/photosHD/IMG_5151.jpg" data-pswp-width="4000" data-pswp-height="6000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_5151.jpg" itemprop="thumbnail" title="Photo of guardian standing an looking at the horizon" alt="Photo Man Guardian Horizon Fukuoka City">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7044.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7044.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7044.jpg" itemprop="thumbnail" title="Photo of a road sign with fog" alt="Photo Road Car Sign Fog">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_7024.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_7024.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_7024.jpg" itemprop="thumbnail" title="Photo of a road through the rear-view mirror" alt="Photo Road Car Rear-view Mirror">
 				</a>
 			</figure>
 			<figure itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-				<a href="assets/photosHD/IMG_4500.jpg" class="img" itemprop="contentUrl" data-size="6000x4000">
+				<a href="assets/photosHD/IMG_4500.jpg" data-pswp-width="6000" data-pswp-height="4000" class="img" itemprop="contentUrl" target="_blank">
 					<img src="assets/photosSD/IMG_4500.jpg" itemprop="thumbnail" title="Photo of a road in lightpainting" alt="Photo Road Car Light Painting Lightpainting">
 				</a>
 			</figure>
 		</div>
 	</div>
-	<!-- Root element of PhotoSwipe. Must have class pswp. -->
-	<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-
-		<!-- Background of PhotoSwipe. It's a separate element as animating opacity is faster than rgba(). -->
-		<div class="pswp__bg"></div>
-
-		<!-- Slides wrapper with overflow:hidden. -->
-		<div class="pswp__scroll-wrap">
-
-			<!-- Container that holds slides. PhotoSwipe keeps only 3 of them in the DOM to save memory. Don't modify these 3 pswp__item elements, data is added later on. -->
-			<div class="pswp__container">
-				<div class="pswp__item"></div>
-				<div class="pswp__item"></div>
-				<div class="pswp__item"></div>
-			</div>
-
-			<!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
-			<div class="pswp__ui pswp__ui--hidden">
-
-				<div class="pswp__top-bar">
-
-					<!--  Controls are self-explanatory. Order can be changed. -->
-
-					<div class="pswp__counter"></div>
-
-					<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
-
-					<!-- <button class="pswp__button pswp__button--share" title="Share"></button> -->
-
-					<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
-
-					<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
-
-					<!-- Preloader demo https://codepen.io/dimsemenov/pen/yyBWoR -->
-					<!-- element will get class pswp__preloader--active when preloader is running -->
-					<div class="pswp__preloader">
-						<div class="pswp__preloader__icn">
-							<div class="pswp__preloader__cut">
-								<div class="pswp__preloader__donut"></div>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
-				</button>
-
-				<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
-				</button>
-
-				<div class="pswp__caption">
-					<div class="pswp__caption__center"></div>
-				</div>
-
-			</div>
-
-		</div>
-	</div>
 
 	<br>
 
-	<a name="book"></a>
 	<div class="iframe-container">
 		<iframe class="center" frameborder="0" scrolling="no" src="https://www.youtube.com/embed/bmvWlg7XMo4"></iframe>
 	</div>
